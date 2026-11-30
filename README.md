@@ -5,7 +5,7 @@ import randomвыфвыфвыфвыфвфыжжжжжжжжж
 import time
 dsad
 sa
-ds
+dsыфыфыфыффыыф
 ad
 sa
 dsa
