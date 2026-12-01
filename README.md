@@ -161,7 +161,7 @@ def add_xp(amount):
 
         player["xp"] -= required
         player["level"] += 1
-
+выфвывывыфвыф
         # Бонус за уровень
         player["coins"] += 50
         player["total_coins"] += 50
